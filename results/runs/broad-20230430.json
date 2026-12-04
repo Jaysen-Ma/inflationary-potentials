@@ -1,0 +1,10 @@
+{
+  "search": "broad",
+  "seed": 20230430,
+  "population": 100,
+  "generations": 100,
+  "distinct_visited": 9314,
+  "distinct_viable": 237,
+  "source": "c8b9ac649d6751dedee40c176c88c8be75aad86c4807ee22a0f9afefdd45bca1",
+  "sha256": "1bcd3bf32109a9e7fd6d9e03d092f6a62f7337a78c872803fdd1160b0536c338"
+}

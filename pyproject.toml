@@ -1,0 +1,23 @@
+[project]
+name = "inflationary-potentials"
+version = "0.1.0"
+description = "Genetic searches and symbolic regression for viable inflationary potentials"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy==2.2.6", "scipy==1.15.3", "pandas==3.1.2",
+  "matplotlib==3.11.2", "sympy==1.14.0",
+]
+
+[project.optional-dependencies]
+esr = [
+  "esr @ git+https://github.com/Jaysen-Ma/ESR.git@e2337cb37329702850900d00b6c0913f2c93c4a4",
+  "mpi4py==4.1.2", "mpich==5.0.2; sys_platform == 'linux'",
+  "numdifftools==0.11.2", "prettytable==3.19.0",
+]
+
+[tool.setuptools]
+packages = ["inflation"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

@@ -1,0 +1,25 @@
+{
+  "upstream_revision": "e2337cb37329702850900d00b6c0913f2c93c4a4",
+  "nodes": 6,
+  "catalogue_expressions": 4644,
+  "tree_representations": 12558,
+  "finite_fits": 3576,
+  "finite_ranked_entries": 3341,
+  "target_points": 10000,
+  "target_sha256": "ad8f27ba159ab3641d38fcab10836c51f4a519020a1a5f527ec7a764e14ea68d",
+  "mpi_ranks": 8,
+  "rank_seed_base": 20230424,
+  "python_hash_seed": 0,
+  "fit_seed": "first four big-endian bytes of SHA-256 of 20230424:<stripped expression>",
+  "fit_timeout_seconds": 60,
+  "generator_seed": 1234,
+  "max_optimizer_starts": 30,
+  "converged_starts": 5,
+  "optimizer_initial_range": [
+    0,
+    3
+  ],
+  "use_det_I": false,
+  "snap_choice": 0,
+  "plotted_fit_losses_verified_by": "python -m inflation.report"
+}

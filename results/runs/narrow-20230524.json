@@ -1,0 +1,10 @@
+{
+  "search": "narrow",
+  "seed": 20230524,
+  "population": 100,
+  "generations": 100,
+  "distinct_visited": 9431,
+  "distinct_viable": 436,
+  "source": "c8b9ac649d6751dedee40c176c88c8be75aad86c4807ee22a0f9afefdd45bca1",
+  "sha256": "ba24be39aa354ad6b1644e2000eb5b18e7c56ffb40e9976a7a99356dc5946150"
+}
